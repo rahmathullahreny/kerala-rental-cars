@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>All Kerala Rental Cars</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<section class="hero">
+  <nav class="nav">
+    <div class="logo">
+      <img class="logo-img" src="images/image_1.png" alt="All Kerala Rental Cars Logo">
+      <div><h2>ALL KERALA RENTAL CARS</h2><p>"Kerala's AI-powered car rental platform."</p></div>
+    </div>
+    <div class="menu"><a>Home</a><a href="#cars">Cars</a><a>Luxury Cars</a><a href="#how-to-order">How It Works</a><a>About Us</a><a>Contact</a></div>
+    <div class="nav-actions"><div class="circle">♡</div><a class="login" id="loginBtn" onclick="openAuthModal()">🔍 Login / Register</a><span class="user-pill" id="userPill"></span><button class="logout-btn" id="logoutBtn" onclick="logoutUser()">Logout</button></div>
+  </nav>
+
+  <div class="hero-content">
+    <div>
+      <h1>Kerala’s AI-Powered<br>Car Rental Platform</h1>
+      <p class="hero-text">From budget to ultra luxury — find the perfect ride for every journey and occasion.</p>
+      <div class="benefits">
+        <div class="benefit"><span class="benefit-icon">♻</span><div><b>AI-Powered Search</b><span>Find the best car instantly</span></div></div>
+        <div class="benefit"><span class="benefit-icon">🛡</span><div><b>Best Price Guarantee</b><span>Luxury at budget prices</span></div></div>
+        <div class="benefit"><span class="benefit-icon">☏</span><div><b>24/7 Support</b><span>We’re always here to help</span></div></div>
+      </div>
+    </div>
+    <div class="hero-logo-center">
+      <img src="images/image_1.png" alt="Logo">
+      <h3>ALL KERALA RENTAL CARS</h3>
+      <p>"Kerala's AI-powered car rental platform."</p>
+    </div>
+  </div>
+</section>
+
+<div class="search-box">
+  <div class="search-item"><label>Pick-up Location</label><div>📍 Kochi, Kerala</div></div>
+  <div class="search-item"><label>Drop-off Location</label><div>📍 Kochi, Kerala</div></div>
+  <div class="search-item"><label>Pick-up Date</label><div>📅 24 May 2025</div></div>
+  <div class="search-item"><label>Drop-off Date</label><div>📅 27 May 2025</div></div>
+  <div class="search-item"><label>Category</label><div>🚘 All Categories</div></div>
+  <button class="search-btn" onclick="document.getElementById('cars').scrollIntoView({behavior:'smooth'})">🔍 Search Cars</button>
+</div>
+
+
+
+
+<div style="max-width:1200px;margin:22px auto;background:#ecfdf5;color:#065f46;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  Ultra luxury pricing updated to realistic premium rental prices in Kerala. These cars are expensive, but not unrealistically high. Rolls Royce, Lamborghini, Ferrari, Porsche, Bentley and other supercars now use balanced luxury pricing.
+</div>
+
+
+<div class="brands">
+  <div class="brand-all"><b>All Brands</b><span>50+ Brands</span></div>
+  <div class="brand"><span class="brand-icon">S</span>Maruti Suzuki</div><div class="brand"><span class="brand-icon">H</span>Hyundai</div><div class="brand"><span class="brand-icon">H</span>Honda</div><div class="brand"><span class="brand-icon">T</span>Toyota</div><div class="brand"><span class="brand-icon">K</span>Kia</div><div class="brand"><span class="brand-icon">M</span>Mahindra</div><div class="brand"><span class="brand-icon">T</span>Tata</div><div class="brand"><span class="brand-icon">BMW</span>BMW</div><div class="brand"><span class="brand-icon">★</span>Mercedes-Benz</div><div class="brand"><span class="brand-icon">•••</span>More</div>
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#fff7ed;color:#9a3412;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  Owner/shop listing details added: each car card now shows who has the car, owner phone, address, availability time, and pickup/delivery location. These are demo details for the website prototype and can be replaced with real owner data.
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#dcfce7;color:#166534;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  Direct owner contact added. Customers can now directly call or WhatsApp the car owner from each vehicle card without any middleman or indirect call.
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#dcfce7;color:#166534;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  Availability system added. Each car now shows Available or Unavailable/Booked. Owners can mark the car as available or unavailable, and customers can directly call or WhatsApp the owner from the car card.
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#dbeafe;color:#1e3a8a;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  Editable owner details added. Owners can now change the owner name and phone number directly from each car card.
+</div>
+
+
+<div style="max-width:1200px;margin:24px auto;background:linear-gradient(135deg,#06172b,#111827);color:white;border-radius:22px;padding:28px;box-shadow:0 25px 60px rgba(0,0,0,.28)">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+    <div>
+      <div style="display:inline-block;background:#10c779;color:#06172b;padding:8px 14px;border-radius:999px;font-weight:950;font-size:12px">VIP WEDDING & SUPERCARS</div>
+      <h2 style="font-size:42px;margin:14px 0 10px">Arrive Like Royalty.</h2>
+      <p style="max-width:720px;color:#dbeafe;line-height:1.7;font-weight:700">
+        Professional premium wedding and celebrity cars including McLaren, Ferrari, Lamborghini, Rolls Royce, Bentley, Porsche and Bugatti. Perfect for VIP weddings, luxury events, cinema shoots and premium travel in Kerala.
+      </p>
+    </div>
+    <div style="background:rgba(255,255,255,.08);padding:18px;border-radius:18px;border:1px solid rgba(255,255,255,.12)">
+      <div style="font-size:14px;color:#10d486;font-weight:950">Premium Rental Range</div>
+      <div style="font-size:44px;font-weight:950">₹40,000 – ₹1,50,000+</div>
+      <div style="color:#cbd5e1;font-weight:700">Professional VIP wedding & supercar rentals</div>
+    </div>
+  </div>
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#06172b;color:white;border-radius:18px;padding:18px 24px;font-weight:900;line-height:1.7;box-shadow:0 18px 50px rgba(0,0,0,.22)">
+  Professional pricing updated: VIP Wedding & Supercars now start around ₹40,000/day, premium models average around ₹80,000/day, and rare supercars can go above ₹1,00,000/day. This keeps the website high-quality, realistic, and premium.
+</div>
+
+
+<section class="order-section" id="how-to-order">
+  <h2>How to Order / Book a Car</h2>
+  <p>
+    Customers can book directly from the car card. No middleman is needed.
+    Check the car details, availability, owner name, owner phone number, address,
+    pickup/delivery location, and then contact the owner directly.
+  </p>
+
+  <div class="order-steps">
+    <div class="order-step">
+      <b>1. Choose Car</b>
+      <span>Select Budget, Family, Luxury, Ultra Luxury, Modified, or VIP Wedding car.</span>
+    </div>
+
+    <div class="order-step">
+      <b>2. Check Details</b>
+      <span>See price/day, seats, fuel, availability, owner name, address, and location.</span>
+    </div>
+
+    <div class="order-step">
+      <b>3. Contact Owner</b>
+      <span>Click “Call Owner”, “WhatsApp Owner”, or “Buy Enquiry” from the car card.</span>
+    </div>
+
+    <div class="order-step">
+      <b>4. Confirm Booking</b>
+      <span>For rent, send pickup place, date, time, and duration. For purchase, contact the owner directly and verify RC, insurance, condition, KM driven, and final price.</span>
+    </div>
+  </div>
+
+  <div class="order-example">
+    Example WhatsApp message: “Hi, I want to book this car. Pickup location: Kochi.
+    Date: Sunday. Time: 10 AM. Duration: 1 day. Please confirm availability.”
+  </div>
+</section>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#fefce8;color:#713f12;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#06172b;color:white;border-radius:18px;padding:18px 24px;font-weight:950;line-height:1.7">
+  Real owner phone numbers are now clearly visible on every car card for direct call and WhatsApp booking.
+</div>
+
+
+<div style="max-width:1200px;margin:22px auto;background:#f1f5f9;color:#334155;border-radius:16px;padding:16px 22px;font-weight:900;line-height:1.6">
+  Car lock system added. Locked cars show a lock badge and editing/upload options are disabled until unlocked.
+</div>
+
+
+<section class="favorite-panel">
+  <h3>❤️ Favorite Cars</h3>
+  <div style="color:#64748b;font-weight:800">
+    Save your favorite cars for quick access later.
+  </div>
+
+  <div class="favorite-list" id="favoriteList"></div>
+</section>
+
+<main class="main" id="cars">
+  <aside class="sidebar">
+    <div class="side-head"><h3>Filter By</h3><span class="clear" onclick="clearSidebarFilters()">Clear All</span></div>
+    <div class="filter-group">
+      <b>Category</b>
+      <label class="check"><input class="category-filter" type="checkbox" value="All" checked> All Categories</label>
+      <label class="check"><input class="category-filter" type="checkbox" value="Budget Cars"> Budget Cars</label>
+      <label class="check"><input class="category-filter" type="checkbox" value="Family Cars"> Family Cars</label>
+      <label class="check"><input class="category-filter" type="checkbox" value="SUV Cars"> SUV Cars</label>
+      <label class="check"><input class="category-filter" type="checkbox" value="Luxury Cars"> Luxury Cars</label>
+      <label class="check"><input class="category-filter" type="checkbox" value="Ultra Luxury Cars"> Ultra Luxury Cars</label>
+      <label class="check"><input class="category-filter" type="checkbox" value="Modified Cars"> Modified Cars</label>
+    </div>
+    <div class="filter-group">
+      <b>Max Price (Per Day)</b>
+      <p style="color:#10b981;font-weight:900">₹1,200 — <span id="priceValue">₹1,50,000+</span></p>
+      <input id="priceRange" type="range" min="1200" max="150000" step="500" value="150000" oninput="updatePriceLabel()">
+    </div>
+    <div class="filter-group">
+      <b>Fuel Type</b>
+      <label class="check"><input class="fuel-filter" type="checkbox" value="Petrol"> Petrol</label>
+      <label class="check"><input class="fuel-filter" type="checkbox" value="Diesel"> Diesel</label>
+      <label class="check"><input class="fuel-filter" type="checkbox" value="Hybrid"> Hybrid</label>
+      <label class="check"><input class="fuel-filter" type="checkbox" value="Electric"> Electric</label>
+    </div>
+    <div class="filter-group">
+      <b>Transmission</b>
+      <label class="check"><input class="gear-filter" type="checkbox" value="Manual"> Manual</label>
+      <label class="check"><input class="gear-filter" type="checkbox" value="Automatic"> Automatic</label>
+    </div>
+    <button class="apply" onclick="applySidebarFilters()">Apply Filters</button>
+  </aside>
+
+  <section>
+    <div class="content-head"><div><h2>150 Cars Available</h2><div id="resultCount" class="result-count">Showing all cars</div></div><div class="sort">Sort By: <select><option>Popular</option><option>Low Price</option><option>Luxury</option></select></div></div>
+    <div class="tabs"><button class="tab active" onclick="filterCars('All', event)">All Cars</button><button class="tab" onclick="filterCars('Budget Cars', event)">Budget Cars</button><button class="tab" onclick="filterCars('Family Cars', event)">Family Cars</button><button class="tab" onclick="filterCars('SUV Cars', event)">SUV Cars</button><button class="tab" onclick="filterCars('Luxury Cars', event)">Luxury Cars</button><button class="tab" onclick="filterCars('Ultra Luxury Cars', event)">Ultra Luxury</button><button class="tab" onclick="filterCars('Modified Cars', event)">Modified</button><button class="tab" onclick="filterCars('VIP Wedding & Supercars', event)">VIP Wedding</button></div>
+    <div id="carGrid" class="car-grid"></div>
+  </section>
+</main>
+
+<section class="trust">
+  <div class="trust-item"><div class="trust-icon">▣</div><div><b>No Hidden Charges</b><span>Transparent pricing always</span></div></div>
+  <div class="trust-item"><div class="trust-icon">🚗</div><div><b>Well Maintained Cars</b><span>Quality & safety guaranteed</span></div></div>
+  <div class="trust-item"><div class="trust-icon">🛡</div><div><b>Easy Booking</b><span>Book in just 2 minutes</span></div></div>
+  <div class="trust-item"><div class="trust-icon">🚚</div><div><b>Doorstep Delivery</b><span>We deliver to your location</span></div></div>
+</section>
+
+<section class="footer-card">
+  <div class="logo"><img class="logo-img" src="images/image_1.png"><div><h2>ALL KERALA RENTAL CARS</h2><p>"Kerala's AI-powered car rental platform."</p></div></div>
+  <div><b>Need Help? Call Us 24/7</b><div class="phone">+91 8606151919</div><a href="https://wa.me/918606151919?text=Hi%20All%20Kerala%20Rental%20Cars%2C%20I%20want%20to%20book%20a%20rental%20car." target="_blank" rel="noreferrer" style="display:inline-block;margin-top:8px;color:#10d486;font-weight:950">WhatsApp: 8606151919</a></div>
+  <a class="whatsapp" href="https://wa.me/918606151919?text=Hi%20All%20Kerala%20Rental%20Cars%2C%20I%20want%20to%20book%20a%20rental%20car." target="_blank" rel="noreferrer">💬 Chat on WhatsApp</a>
+</section>
+
+
+<div class="auth-modal" id="authModal">
+  <div class="auth-box">
+    <div class="auth-head">
+      <h2>Login / Register</h2>
+      <button class="auth-close" onclick="closeAuthModal()">×</button>
+    </div>
+
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="loginTab" onclick="switchAuth('login')">Login</button>
+      <button class="auth-tab" id="registerTab" onclick="switchAuth('register')">Register</button>
+    </div>
+
+    <form class="auth-form active" id="loginForm" onsubmit="loginUser(event)">
+      <div id="loginMsg" class="auth-msg"></div>
+      <label>Email
+        <input id="loginEmail" type="email" placeholder="Enter your email" required>
+      </label>
+      <label>Password
+        <input id="loginPassword" type="password" placeholder="Enter your password" required>
+      </label>
+      <button class="auth-submit" type="submit">Login</button>
+    </form>
+
+    <form class="auth-form" id="registerForm" onsubmit="registerUser(event)">
+      <div id="registerMsg" class="auth-msg"></div>
+      <label>Full Name
+        <input id="registerName" type="text" placeholder="Enter your name" required>
+      </label>
+      <label>Email
+        <input id="registerEmail" type="email" placeholder="Enter your email" required>
+      </label>
+      <label>Phone Number
+        <input id="registerPhone" type="tel" placeholder="+91 98765 43210" required>
+      </label>
+      <label>Password
+        <input id="registerPassword" type="password" placeholder="Create password" minlength="4" required>
+      </label>
+      <button class="auth-submit" type="submit">Create Account</button>
+    </form>
+  </div>
+</div>
+
+
+<div class="chatbot-float">
+  <div class="chatbot-panel" id="chatbotPanel">
+    <div class="chatbot-head">
+      <h3>🤖 AI Car Suggestion Bot</h3>
+      <button class="chatbot-close" onclick="toggleChatbot(false)">×</button>
+    </div>
+    <div class="chatbot-body">
+      <div id="chatbotResult" class="chatbot-result">
+        Hi! Tell me your budget, seats, car type, or trip need. Example: “luxury wedding car”, “7 seater under 5000”, “no luxury family car”.
+      </div>
+      <form class="chatbot-form" onsubmit="askCarBot(event)">
+        <input id="chatbotInput" placeholder="Ask for a car..." />
+        <button>Ask</button>
+      </form>
+      <div class="quick-prompts">
+        <button onclick="setBotPrompt('budget car under 3000')" type="button">Budget under 3000</button>
+        <button onclick="setBotPrompt('luxury wedding car')" type="button">Luxury wedding</button>
+        <button onclick="setBotPrompt('7 seater family car')" type="button">7 seater</button>
+        <button onclick="setBotPrompt('ultra luxury car')" type="button">Ultra luxury</button>
+      </div>
+    </div>
+  </div>
+  <button class="chatbot-btn" id="chatbotBtn" onclick="toggleChatbot(true)">🤖 AI Car Bot</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
